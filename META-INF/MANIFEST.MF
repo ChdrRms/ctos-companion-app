@@ -1,0 +1,536 @@
+Manifest-Version: 1.0
+Created-By: 1.6.0_65 (Apple Inc.)
+
+Name: res/drawable-xhdpi/com_playstation_companionutil_drawable_ps4.pn
+ g
+SHA1-Digest: xEgBcKa13v1jP0nnNW88tNhRgG0=
+
+Name: res/drawable-mdpi/notify_panel_notification_icon_bg.png
+SHA1-Digest: CbiOmu2xHaCO/6a1W1iVByfqK/A=
+
+Name: assets/Audio/Global_BNK.bnk
+SHA1-Digest: eP2fH54FftpHzf+ebT9fiiDl9GI=
+
+Name: res/drawable/com_playstation_companionutil_drawable_header_butto
+ n_press.xml
+SHA1-Digest: fTekGBZltqnYR/XA02H/raxVXic=
+
+Name: res/layout/com_playstation_companionutil_layout_activity_passcod
+ e_input.xml
+SHA1-Digest: RtyKJ/MONBOwhdGURt1XQVUflA4=
+
+Name: assets/Audio/372876808.wem
+SHA1-Digest: Xfz09+kDhnfCW0vC96NCCVCKjQo=
+
+Name: res/drawable/com_playstation_companionutil_drawable_alert_dialog
+ _button_press.xml
+SHA1-Digest: FQK7tD/zy/WOaaBXRb072AiGC+w=
+
+Name: assets/Audio/1021243445.wem
+SHA1-Digest: K56y00VmOsgjZV7xsFnxBZFAFD4=
+
+Name: assets/Audio/553020318.wem
+SHA1-Digest: czG9AfztNu1+G5QJcq0Ggz8Z92k=
+
+Name: res/layout-land/com_playstation_companionutil_layout_activity_re
+ mote_osk_single_line.xml
+SHA1-Digest: oFeUcKEnG+z1wZ05xr9AjR7BfFY=
+
+Name: assets/Audio/23418202.wem
+SHA1-Digest: Ov/Q3hgRPjTFBWphXVnX68vBLLQ=
+
+Name: res/layout/com_playstation_companionutil_layout_activity_remote_
+ osk_single_line.xml
+SHA1-Digest: DYAa/s9ovFen37osr49vi+sCq6U=
+
+Name: assets/Audio/398147131.wem
+SHA1-Digest: 8cU7NQ3eYFjX/V9axRBbcnpCZHo=
+
+Name: assets/Audio/323000239.wem
+SHA1-Digest: x3/wpmXXGkBtWvzYnZrmVlTBw6I=
+
+Name: assets/Audio/587205280.wem
+SHA1-Digest: KCm8Awf3T/CifmXynYEDA14sKn4=
+
+Name: assets/Localization/CHT.bof
+SHA1-Digest: nWCes9ucdeIq4XlqfuVd/5gA5lQ=
+
+Name: assets/Audio/673473827.wem
+SHA1-Digest: TunYlSURVENRwOaHC3cNkrWHpuA=
+
+Name: assets/Audio/423581440.wem
+SHA1-Digest: Ak2skCm4k0ePWlBJuCZJNrfqVBM=
+
+Name: assets/Audio/813670034.wem
+SHA1-Digest: PWFG1h4gKBFy1RlWKpnMU2Oz14s=
+
+Name: res/drawable/versus.png
+SHA1-Digest: wLmwxX7rmKv+JkCUltYeBZTF9kc=
+
+Name: assets/Audio/869247199.wem
+SHA1-Digest: Xp908RQ4+UR88yzFZW6N2VzCZOU=
+
+Name: assets/Audio/26879428.wem
+SHA1-Digest: ewZSr547YXzOa/yUiQ2Xh8zX4c8=
+
+Name: assets/Audio/PluginInfo.xml
+SHA1-Digest: AgSsAA1srNuzdKnmVjIftgx6Eeg=
+
+Name: assets/Localization/Swedish.bof
+SHA1-Digest: Dh0Cn4e9wJ6k8n7Aczj2cj2TSoE=
+
+Name: assets/Audio/496499110.wem
+SHA1-Digest: afJtKYV8J9KU0bowY88BY2esVN0=
+
+Name: res/drawable/com_playstation_companionutil_drawable_button_no_pr
+ ess.xml
+SHA1-Digest: zcfqxnHC11Aq1eMSy2NQh3pV/l0=
+
+Name: assets/Audio/1015316402.wem
+SHA1-Digest: aJ1opuzGJ8NUoRjQ0BvPOfC4axw=
+
+Name: assets/Audio/943882725.wem
+SHA1-Digest: Do/EOE0nro/JVODHF3lK+rC2dCQ=
+
+Name: assets/Audio/411447808.wem
+SHA1-Digest: XUk4gdcNVueXtDv602l2L1wEV40=
+
+Name: assets/Localization/Finnish.bof
+SHA1-Digest: 3n2YxYc8RB7C9RukQPiaRfi/SaA=
+
+Name: assets/Audio/548133530.wem
+SHA1-Digest: 9CuOkB7eNTHrx/Z+CfCQbjxqfPY=
+
+Name: assets/Audio/85120632.wem
+SHA1-Digest: 5Egc7CEHzeDkuo7rFSjh1Wi04zI=
+
+Name: assets/Audio/946304046.wem
+SHA1-Digest: HmfhhlAHdqK7GQu49CI9PmZp3Tw=
+
+Name: assets/Localization/French.bof
+SHA1-Digest: LafzEKT2tJa8+ccnhsAIhziZ4z4=
+
+Name: assets/Localization/Dutch.bof
+SHA1-Digest: bsTVbJknPQ/1c0fUWrt3DfGh6nM=
+
+Name: res/anim/com_playstation_companionutil_anim_slide_out_osk.xml
+SHA1-Digest: sWHmhRk7GhNtHqHOShaT+MynNrA=
+
+Name: assets/Audio/120251355.wem
+SHA1-Digest: ZUM2UCTYstd8sQ5MAE4Pz2vutFM=
+
+Name: assets/Audio/22652653.wem
+SHA1-Digest: hb6Dvbg5QzR7a9FKZBzMxVaG0Pw=
+
+Name: res/layout-land/com_playstation_companionutil_layout_activity_pi
+ ncode_input.xml
+SHA1-Digest: VLbIRuVvd1EEpWmH6AkkdbFV3jQ=
+
+Name: assets/Audio/43670201.wem
+SHA1-Digest: PrUHmMnSbuxRBvBoJv0EJztThgk=
+
+Name: res/layout/com_playstation_companionutil_layout_activity_signin.
+ xml
+SHA1-Digest: 69Er1PAu4u4b/2AhDm//hjOaMQo=
+
+Name: assets/Localization/Polish.bof
+SHA1-Digest: bmgePJ3Sq8f4WcnQz0VGD43g1YQ=
+
+Name: assets/Audio/551965567.wem
+SHA1-Digest: A4aRjKVH2nqGvx6A08R+C3c63HM=
+
+Name: res/drawable/background.png
+SHA1-Digest: Jqz0Q/vZc6iCjttNXIp5+5AKkqQ=
+
+Name: res/drawable-sw640dp/com_playstation_companionutil_drawable_comm
+ on_background.jpg
+SHA1-Digest: T3ttK76uFOhUtw9wSUBe7mTK4F4=
+
+Name: res/drawable-hdpi/ic_launcher.png
+SHA1-Digest: Vj/qhxk8ic8FE0/kT6E3vgRJ4mE=
+
+Name: resources.arsc
+SHA1-Digest: 4Swq60THIJXRxD9dceDl/j9QLXA=
+
+Name: assets/Audio/373550005.wem
+SHA1-Digest: 84neMGDnxw6WgiKVLr4flNaQniE=
+
+Name: AndroidManifest.xml
+SHA1-Digest: +dCV8zzmFnroCQZ2PYgYeUIHlo0=
+
+Name: res/drawable/com_playstation_companionutil_drawable_header_butto
+ n_no_press.xml
+SHA1-Digest: 3TgQRFrqxdVlcei1Iqvy8mxQxZw=
+
+Name: assets/Audio/240124433.wem
+SHA1-Digest: 0MrLzUyGDUDisf2fEKbgnbtC8d0=
+
+Name: res/drawable-xxhdpi/icon.png
+SHA1-Digest: SqUP7olziSjeUTAmWtPhUptSt+U=
+
+Name: assets/Localization/Korean.bof
+SHA1-Digest: gFfI/ILGftanxk23RreC1dm9c+I=
+
+Name: assets/Audio/950860172.wem
+SHA1-Digest: 6m+Ygfl3963HJvs4i4X1E0Esxh4=
+
+Name: res/drawable-mdpi/com_playstation_companionutil_drawable_common_
+ background.jpg
+SHA1-Digest: Dgv0GSR2fkEwTfcR4+88SHjxoeU=
+
+Name: res/layout/com_playstation_companionutil_layout_activity_pincode
+ _input.xml
+SHA1-Digest: ZKbpwOIzoAZAtSsmJJ4lKQ8WJCU=
+
+Name: assets/Audio/451015601.wem
+SHA1-Digest: LtapaYqhBpf5yxofzqT3FKiF86o=
+
+Name: assets/Audio/1036680925.wem
+SHA1-Digest: rq/XqSGBYJSTmRcZ5w50v4r19jA=
+
+Name: assets/Audio/236674903.wem
+SHA1-Digest: iUfcdrHeOEdMak+/vnogIgM0gws=
+
+Name: assets/gamedata.fat
+SHA1-Digest: BKqN6wE8yVh9K+r7HbOKeDMrwa0=
+
+Name: assets/Localization/Hungarian.bof
+SHA1-Digest: J99xAnnOFuAp/G9FS9PN4Uvs03Y=
+
+Name: res/drawable-sw960dp/com_playstation_companionutil_drawable_comm
+ on_background.jpg
+SHA1-Digest: g6INlMuCBchscnZxwKxZKSxAqwA=
+
+Name: res/layout-land/com_playstation_companionutil_layout_activity_pa
+ sscode_input_small.xml
+SHA1-Digest: y6jI6qahYgqbibVIdOx5rySvnrg=
+
+Name: assets/gamedata
+SHA1-Digest: Yh5c2gjADsZTzCXJbRYECz5lPKM=
+
+Name: assets/Localization/Italian.bof
+SHA1-Digest: Rea0rIBe/InF7PHnWUnIBJqDI0A=
+
+Name: assets/Localization/Czech.bof
+SHA1-Digest: eRIcRnnblaCDA544DYXg4uTvV5E=
+
+Name: classes.dex
+SHA1-Digest: JJA8A/6b0GA47po+5QjP+WUBpXU=
+
+Name: assets/Audio/448689503.wem
+SHA1-Digest: oyxDZOWhUcB28UdyurhSe4HU+ek=
+
+Name: assets/Audio/54359144.wem
+SHA1-Digest: kz2Hht/8MYeIwi8QXGbM7BVclwU=
+
+Name: res/layout/com_playstation_companionutil_layout_activity_passcod
+ e_input_small.xml
+SHA1-Digest: 8WB7t6acYvaKBbZV/R4dkxbyRy0=
+
+Name: res/drawable/com_playstation_companionutil_drawable_header_butto
+ n.xml
+SHA1-Digest: ZMcWYahQoPFmu/m7ubN9TxfFWTU=
+
+Name: res/drawable-xhdpi/com_playstation_companionutil_drawable_common
+ _native_header.9.png
+SHA1-Digest: Gtd35WVB/kzX4UpXi5RuWevaJ08=
+
+Name: res/drawable/icon.png
+SHA1-Digest: SqUP7olziSjeUTAmWtPhUptSt+U=
+
+Name: assets/Audio/337076021.wem
+SHA1-Digest: YsqpFSNo3BDrmohzAOZc5LO1WrM=
+
+Name: assets/Audio/93786173.wem
+SHA1-Digest: 5fYOzew2DKK7KxqY64HkiJMV45o=
+
+Name: assets/Audio/201497324.wem
+SHA1-Digest: tKCBhmLdwnJbx6YQPIafpj9fPM4=
+
+Name: res/layout/com_playstation_companionutil_layout_column.xml
+SHA1-Digest: ddZjnGVLEV5Nktngdy+FYNMgD9I=
+
+Name: res/drawable-sw1024dp/com_playstation_companionutil_drawable_com
+ mon_background.jpg
+SHA1-Digest: k1Y9NjH597KrWTvdrvaaDBaQwZQ=
+
+Name: res/drawable/com_playstation_companionutil_drawable_background.x
+ ml
+SHA1-Digest: Taon/M9yuwsvcBHGEDhrDHcOGdY=
+
+Name: res/layout/com_playstation_companionutil_layout_activity_login_p
+ rocessing.xml
+SHA1-Digest: zbfVz2vfX9owYR83JuUln+gPpdk=
+
+Name: assets/Audio/713636698.wem
+SHA1-Digest: 35pfO+arKn1iJv/qBqvZUJ84XMg=
+
+Name: assets/DataPathValidation.sentinel
+SHA1-Digest: 2jmj7l5rSw0yVb/vlWAYkK/YBwk=
+
+Name: assets/Audio/884134964.wem
+SHA1-Digest: Iss6oHwK0YcLodfXAGUYuavz2Pg=
+
+Name: res/layout-land/com_playstation_companionutil_layout_activity_re
+ mote_osk_multi_line.xml
+SHA1-Digest: v9hIDoCwrvZQe63nXalsCibqYA0=
+
+Name: assets/Audio/733024212.wem
+SHA1-Digest: 8o1Xv9OzKLN7Blwv1RgX0q9sveI=
+
+Name: res/layout/com_playstation_companionutil_layout_alert_dialog.xml
+SHA1-Digest: JWRh0j/RQt3+39Sx6MInJJS1G6k=
+
+Name: assets/Audio/748739144.wem
+SHA1-Digest: F/Y487s8MteeMnZ7d9DgYRBN8Yg=
+
+Name: assets/Audio/765987515.wem
+SHA1-Digest: 6g/fPJmW4hr83qMFkESn1eGY/gA=
+
+Name: assets/Audio/910285708.wem
+SHA1-Digest: KWx2G+WaRXBwhy2LcAyb3qCuD88=
+
+Name: assets/Localization/Danish.bof
+SHA1-Digest: 0yAlkaP9eDOsTXm9Yg68v9FJZ08=
+
+Name: assets/Localization/Russian.bof
+SHA1-Digest: 9yzuqjVbL9qkOtpi//C98BaXhhE=
+
+Name: assets/Audio/97890295.wem
+SHA1-Digest: 3dFbcpK4eE2g5joYVrxTPTLBb08=
+
+Name: res/drawable-ldpi/icon.png
+SHA1-Digest: EqWUBJFjyXhn6Yc1HXnohbQuIBc=
+
+Name: assets/Audio/710225473.wem
+SHA1-Digest: yKWDYYZMMqvuXggDj0o+04JpFcc=
+
+Name: res/drawable/intrusion.png
+SHA1-Digest: cRIypDF10+WJ88q1DYfEjOHFvp4=
+
+Name: assets/Audio/Init.bnk
+SHA1-Digest: gGYgP/FWruoZaTZSwx3hYd/yRRY=
+
+Name: res/drawable-mdpi/icon.png
+SHA1-Digest: ovAYWwzAE9Z2Yn+PpKFb9DvfGD0=
+
+Name: assets/Audio/996501443.wem
+SHA1-Digest: CVfunf5W0wc9GEWs4mK5urJ818A=
+
+Name: res/drawable-xhdpi/com_playstation_companionutil_drawable_phone_
+ login_passcode_asterisk.png
+SHA1-Digest: Hlkbbwr0+nd42RXEdXWNWy/12V4=
+
+Name: assets/Audio/129728570.wem
+SHA1-Digest: 4R6sLAMsiLokCReP4HVQhA4Rt0I=
+
+Name: assets/Audio/311278821.wem
+SHA1-Digest: Y715ejuScODOR1EJf1dZz1GAGYs=
+
+Name: assets/RunTimeArguments.arg
+SHA1-Digest: wQGSPkJkIXLuYYPej/yR0G72X/E=
+
+Name: assets/Audio/183301324.wem
+SHA1-Digest: mVQkxSrbVrebFC4G7JkLB9aTlm8=
+
+Name: res/layout/com_playstation_companionutil_layout_activity_connect
+ ing.xml
+SHA1-Digest: b6/rIViOHLB/0ue4zVitV05ZhZ0=
+
+Name: res/drawable/com_playstation_companionutil_drawable_boder.xml
+SHA1-Digest: hIOhPnAVDQfmki0jPD9xse7KBvU=
+
+Name: assets/Audio/515129113.wem
+SHA1-Digest: dbuiAR+LlNG4r9TIzPCKAq5BIrg=
+
+Name: assets/Audio/36527016.wem
+SHA1-Digest: bxAFz+QDXMOKrCBETfSAlgEouBY=
+
+Name: res/layout-land/com_playstation_companionutil_layout_activity_pa
+ sscode_input.xml
+SHA1-Digest: xntw5CJfI+u/DGH6YdzkVrlkzLo=
+
+Name: assets/signature.android
+SHA1-Digest: SeToIHvvqdAuUNee92kItbXQCr4=
+
+Name: assets/Audio/148842203.wem
+SHA1-Digest: Kj/ze164rPEzPC9dzNSdYcDoZ7k=
+
+Name: res/drawable/com_playstation_companionutil_drawable_edit_white_f
+ rame.xml
+SHA1-Digest: yom6zF+UqjennUbvOUeqBWc+y8M=
+
+Name: assets/Audio/734439801.wem
+SHA1-Digest: Asr6+jZgbYq4xxxyA2+wYwB16P4=
+
+Name: res/drawable/com_playstation_companionutil_drawable_alert_dialog
+ .xml
+SHA1-Digest: 7MjnfhLC03TXlwrTw6tyNgSjwqE=
+
+Name: assets/Audio/346167718.wem
+SHA1-Digest: 0vzfoaqfbFUvmHW+jNaw3f+XuA4=
+
+Name: res/layout/main.xml
+SHA1-Digest: aNVrbRVEfauNl4gszw0LLtqN5bs=
+
+Name: res/layout/com_playstation_companionutil_layout_activity_discove
+ ry.xml
+SHA1-Digest: uVhqFpxuiiyiR8OkOrVlCr71n60=
+
+Name: res/drawable-hdpi/notify_panel_notification_icon_bg.png
+SHA1-Digest: QkKvlylhRTpR1HxxoAZMe0tB4/Q=
+
+Name: assets/Audio/568668398.wem
+SHA1-Digest: CITsURRSKv0jEaApxDwbSpbpcjk=
+
+Name: assets/Localization/Japanese.bof
+SHA1-Digest: ty+NUr7zw7E25HoR7Qb9FggFXpY=
+
+Name: assets/Audio/684693351.wem
+SHA1-Digest: RF7rCfn6gqPkzg3ZJ4XSd16a7uE=
+
+Name: assets/Localization/Brazilian.bof
+SHA1-Digest: 8FK3XEM5A7UF+yGVVwfU4K4baqU=
+
+Name: assets/Localization/Norwegian.bof
+SHA1-Digest: HrPEKy3GM7PbtG3OCVhK93BRBIQ=
+
+Name: assets/Audio/1026680094.wem
+SHA1-Digest: 680/1ErePR5nzuUkFF2aAs6Trs8=
+
+Name: res/drawable-xhdpi/com_playstation_companionutil_drawable_phone_
+ loading.png
+SHA1-Digest: 1ooBn9HDTAyt15i2R/MfWdAtXKs=
+
+Name: res/layout/com_playstation_companionutil_layout_alert_dialog_gam
+ e_confirm.xml
+SHA1-Digest: eoCoKRqMJ41q9513xdInK2Oz32g=
+
+Name: assets/Audio/116955251.wem
+SHA1-Digest: tTynD76AORhDIga76yO2CKRnbyw=
+
+Name: assets/Audio/681422905.wem
+SHA1-Digest: aRUycVjH7eVSh78m73vGmEI2ikA=
+
+Name: assets/Localization/Spanish.bof
+SHA1-Digest: Br3J3gS2Q59Tw+6lSWoubLNw8I4=
+
+Name: res/drawable/com_playstation_companionutil_drawable_button.xml
+SHA1-Digest: kZnhDNLUb2mKyjTBJ2zAWjnFb7U=
+
+Name: assets/Audio/85642976.wem
+SHA1-Digest: AcwxV3TELl+LWGg6/8PCD9379ko=
+
+Name: res/drawable-ldpi/ic_launcher.png
+SHA1-Digest: i7vxaosoiS+9HzKB7ZgIsXMYRLY=
+
+Name: assets/Localization/German.bof
+SHA1-Digest: k/+puRd17bZTJM1NgdfdvjvcU2o=
+
+Name: assets/Audio/509177963.wem
+SHA1-Digest: l3ssIQe8zdRMQDVncS3QMeBddh8=
+
+Name: assets/Audio/400465605.wem
+SHA1-Digest: F3eRW8LPLQ5Pd1kdnOECWXQx2y0=
+
+Name: assets/Audio/211289330.wem
+SHA1-Digest: nQEMj2PnAxjpi3nx/Rl/JvR5Q8Q=
+
+Name: res/drawable-xhdpi/com_playstation_companionutil_drawable_common
+ _native_list_sepalator.9.png
+SHA1-Digest: 7EifUfJo9Z8nB3HWwZ6cRwY2Wy0=
+
+Name: assets/Audio/753409588.wem
+SHA1-Digest: 4yerNLtfLYv+DV599qi/vlm2YtA=
+
+Name: assets/Localization/SpanishMexican.bof
+SHA1-Digest: Qa5FmOf0x+e8p2Rxomb6s8yLicg=
+
+Name: res/drawable-sw480dp/com_playstation_companionutil_drawable_comm
+ on_background.jpg
+SHA1-Digest: IXhAEKFz8A8uNwTeUaMNDrJgwBM=
+
+Name: assets/Localization/PortuguesePortugal.bof
+SHA1-Digest: oHa8hwN0Fu+wG/xta6pGaDtJL9k=
+
+Name: res/drawable-xhdpi/com_playstation_companionutil_drawable_exclam
+ ationmark.png
+SHA1-Digest: yFi7E+MXl/Rdoecylu7o7A2e+C8=
+
+Name: res/drawable-xhdpi/com_playstation_companionutil_drawable_phone_
+ login_passcode_asterisk_small.png
+SHA1-Digest: 5vg0J7HvA3tkPHvk5xmCJjdJj4E=
+
+Name: assets/Audio/793620382.wem
+SHA1-Digest: dIEOJVtvz8pGKJsOq9RLOZx0JWM=
+
+Name: lib/armeabi/gdbserver
+SHA1-Digest: FTB5i8nYgCgU7RXrvgVmjIGQgwE=
+
+Name: assets/00/0000000000000001/0000000000000001.toc
+SHA1-Digest: YVsbRDoit2VVtlOhMscCWYDsqmE=
+
+Name: res/drawable-xhdpi/icon.png
+SHA1-Digest: E+bQV1D6eCawvA5nzRAnL7yv5VY=
+
+Name: assets/Audio/439734198.wem
+SHA1-Digest: fxV2oi33bHeVfjtuXaciMfvNdTg=
+
+Name: assets/Localization/English.bof
+SHA1-Digest: Qa5FmOf0x+e8p2Rxomb6s8yLicg=
+
+Name: assets/Audio/743544220.wem
+SHA1-Digest: lgoQwU31GNvaQpm+qGNWSNE3dUU=
+
+Name: assets/Audio/419231027.wem
+SHA1-Digest: taJLWbgbSKuWqwMDyZYcDTFXHIo=
+
+Name: lib/armeabi/libWatchDogs.so
+SHA1-Digest: zPf5JWy3J0ii09xMuyuwdQ0NprM=
+
+Name: assets/Audio/822674177.wem
+SHA1-Digest: D1pyvPosS7fMRZdov9I46VdX2lM=
+
+Name: res/layout/com_playstation_companionutil_layout_activity_remote_
+ osk_multi_line.xml
+SHA1-Digest: IU1asuJhpXjZVtRq0OdGUXr0JVo=
+
+Name: assets/Audio/575407534.wem
+SHA1-Digest: JEf1FTzDKTayqe/pzCYKCsuJGkI=
+
+Name: res/drawable/com_playstation_companionutil_drawable_alert_dialog
+ _button.xml
+SHA1-Digest: jQx3+ZbvvrHONixT9Q6hjJSjDvU=
+
+Name: assets/Audio/385886622.wem
+SHA1-Digest: R/76KzoNmMkt/lrgRMhhq26BKS4=
+
+Name: res/drawable-mdpi/ic_launcher.png
+SHA1-Digest: 7Ft/Rirt+l/JRX2KjDREScdbCZk=
+
+Name: res/drawable/com_playstation_companionutil_drawable_button_press
+ .xml
+SHA1-Digest: z0F8Eff96vAjk5teohdayJ8ZWbA=
+
+Name: res/drawable/com_playstation_companionutil_drawable_alert_dialog
+ _button_no_press.xml
+SHA1-Digest: m3U2vxYDslxjisXtQzQgOjt17VY=
+
+Name: assets/api_key.txt
+SHA1-Digest: nmYst/lpZpkBP/3YbLi1dK2Ph9o=
+
+Name: assets/Audio/672197149.wem
+SHA1-Digest: ka2XBuRv82qVzJG+NpjQS1ZA+J8=
+
+Name: assets/Audio/180738608.wem
+SHA1-Digest: gNf9kiQvsHg1fMFKLYZronGGpSM=
+
+Name: assets/Audio/738263218.wem
+SHA1-Digest: OQyWNWgTPTpTHe97GR4e4TCvAtI=
+
+Name: assets/Audio/741247901.wem
+SHA1-Digest: f5QjplUDMzCVoqtgNZbK+GZl95c=
+
+Name: res/drawable-hdpi/icon.png
+SHA1-Digest: hrGDLdRGmUKOwk1At49YA2qFNi0=
+
