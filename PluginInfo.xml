@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginInfo Project="WatchDog_Companion" Platform="Android" Key="F27DD9AC-3" Motion="false">
+	<Plugins>
+		<Plugin Name="Wwise Peak Limiter" ID="7208963" />
+	</Plugins>
+</PluginInfo>
